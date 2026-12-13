@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://matan-moshe-art.github.io/sitemap.xml
